@@ -1,234 +1,88 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Laporan Keuangan Kas RT.02 RW.13</title>
-<meta name="description" content="Laporan keuangan kas warga RT.02 RW.13 tahun 2026">
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laporan Kas RT 02 RW 13 – 2026</title>
 <style>
-:root{
-  --bg:#f1f5f3; --panel:#ffffff; --ink:#16302b; --muted:#5b706b; --line:#d9e3df;
-  --in:#0f766e; --out:#b4531a; --accent:#14532d; --chip:#e2ece8; --warn:#fff4e5;
-  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
-}
-@media (prefers-color-scheme: dark){
-  :root{ --bg:#0f1b18; --panel:#16251f; --ink:#e6f0ec; --muted:#9bb0a9; --line:#2a3d36;
-    --in:#4fd1b5; --out:#f09a62; --accent:#86efac; --chip:#203630; --warn:#2b2418; }
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.5;font-size:15px}
-.wrap{max-width:860px;margin:0 auto;padding:24px 16px 56px}
-h1{font-size:1.5rem;line-height:1.2;margin:0 0 4px;letter-spacing:-.01em}
-h2{font-size:1.05rem;margin:0 0 12px}
-.sub{color:var(--muted);margin:0}
-.visit{color:var(--muted);font-size:.85rem;margin:6px 0 0;min-height:1.3em}
-.num{font-variant-numeric:tabular-nums}
-.tabs{display:flex;gap:6px;overflow-x:auto;padding:18px 0 6px;scrollbar-width:thin}
-.tabs button{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;
-  padding:7px 14px;border-radius:999px;cursor:pointer}
-.tabs button[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
-@media (prefers-color-scheme: dark){.tabs button[aria-selected="true"]{color:#06210f}}
-.tabs button:focus-visible{outline:3px solid var(--in);outline-offset:2px}
-section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:16px}
-.hero .lbl{color:var(--muted);font-size:.9rem}
-.hero .big{font-size:2.3rem;font-weight:700;letter-spacing:-.02em;line-height:1.15}
-.ledger{margin-top:12px;border-top:1px solid var(--line)}
-.ledger div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
-.ledger .in b{color:var(--in)} .ledger .out b{color:var(--out)}
-.note{background:var(--warn);border-radius:8px;padding:10px 12px;margin:12px 0 0;font-size:.88rem}
-table{width:100%;border-collapse:collapse;font-size:.92rem}
-th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{font-weight:600;color:var(--muted);font-size:.85rem}
-td.r,th.r{text-align:right;white-space:nowrap}
-td.in{color:var(--in)} td.out{color:var(--out)}
-tfoot td{font-weight:700;border-bottom:0}
-.scroll{overflow-x:auto}
-.pos h3{font-size:.98rem;margin:18px 0 6px}
-.pos h3:first-of-type{margin-top:0}
-.chips{display:flex;flex-wrap:wrap;gap:4px}
-.chip{background:var(--chip);border-radius:6px;padding:1px 7px;font-size:.8rem}
-.sum{color:var(--muted);margin:0 0 12px}
-.chart svg{width:100%;height:auto;display:block}
-.chart + .chart{margin-top:22px}
-.chart h3{font-size:.95rem;margin:0 0 6px}
-.legend{display:flex;gap:16px;font-size:.85rem;color:var(--muted);margin:0 0 6px}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
-.empty{color:var(--muted)}
-.small{font-size:.8rem;color:var(--muted)}
-.poslist{border:1px solid var(--line);border-radius:10px;margin-bottom:6px}
-.posrow{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:1px solid var(--line)}
-.posrow:last-child{border-bottom:0}
-ul.tx{list-style:none;margin:0;padding:0}
-ul.tx li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line)}
-ul.tx .amt{text-align:right;white-space:nowrap;font-weight:600}
-ul.tx .amt.in,ul.tx .in{color:var(--in)} ul.tx .amt.out,ul.tx .out{color:var(--out)}
-ul.tx li.tot{font-weight:700;border-bottom:0}
+:root{--bg:#f5f7f4;--cd:#fff;--tx:#1c2420;--mu:#68726d;--bd:#dce2dd;--ac:#1f7a5a;--in:#1f7a5a;--out:#c0392b;--ch:#e6eee8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121715;--cd:#1b2220;--tx:#e8eeea;--mu:#9aa5a0;--bd:#2c3633;--ac:#4cc29a;--in:#4cc29a;--out:#ff7b6b;--ch:#25302c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121715;--cd:#1b2220;--tx:#e8eeea;--mu:#9aa5a0;--bd:#2c3633;--ac:#4cc29a;--in:#4cc29a;--out:#ff7b6b;--ch:#25302c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:920px;margin:0 auto;padding:16px}
+h1{font-size:1.35rem;margin:8px 0 2px}.sub{color:var(--mu);margin:0 0 14px;font-size:.9rem}
+.tabs,.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--cd);color:var(--tx);border-radius:999px;padding:6px 14px}
+button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.chip{padding:4px 12px;font-size:.88rem;background:var(--ch)}
+.cards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr);gap:8px;margin:12px 0}.c b{display:block;overflow-wrap:anywhere}.c.big b{font-size:1.45rem}.c.sm{padding:8px 10px}.c.sm b{font-size:.95rem}@media(max-width:560px){.c{padding:8px}.c.sm b{font-size:.8rem}.c.big b{font-size:1.1rem}.c small{font-size:.7rem}.c em{font-size:.68rem}}
+.c{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.c small{color:var(--mu);display:block}.c b{font-size:1.2rem}.c em{font-style:normal;color:var(--mu);font-size:.78rem;display:block}
+.in{color:var(--in)}.out{color:var(--out)}
+.box{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:12px 0}
+.bars{display:flex;gap:8px;align-items:flex-end;height:130px}
+.b{flex:1;text-align:center;font-size:.75rem;color:var(--mu)}
+.bb{height:100px;display:flex;gap:2px;align-items:flex-end;justify-content:center}
+.bb i{width:40%;max-width:18px;min-height:1px;border-radius:3px 3px 0 0}
+.w{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}
+td.d{white-space:normal;min-width:200px}td.n,th.n{text-align:right}
+td.m,th.m{text-align:center;padding:6px 4px}
+tfoot td{font-weight:600}
+.tg{font-size:.7rem;background:var(--ch);border-radius:6px;padding:1px 6px;margin-left:4px;color:var(--mu)}
+input{font:inherit;width:100%;box-sizing:border-box;padding:8px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--cd);color:var(--tx);margin-bottom:10px}
+footer{color:var(--mu);font-size:.8rem;margin-top:18px}h2{font-size:1rem;margin:0 0 8px}
+[hidden]{display:none}
 </style>
-<script data-goatcounter="https://ademiftah.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <h1>Laporan Keuangan Kas RT.02 RW.13</h1>
-    <p class="sub">Tahun 2026 · <span id="upd"></span></p>
-    <p class="visit" id="visit"></p>
-  </header>
-
-  <div class="tabs" id="tabs" role="tablist" aria-label="Pilih bulan"></div>
-
-  <section class="hero" id="hero" aria-live="polite"></section>
-  <section class="pos" id="pos"></section>
-  <section id="tunggakan"></section>
-  <section class="chart" id="charts">
-    <h2>Grafik 2026</h2>
-    <div class="chart" id="c1"></div>
-    <div class="chart" id="c2"></div>
-  </section>
-</div>
-
+<script data-goatcounter="https://ademiftah.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body><main>
+<h1>Laporan Keuangan Kas RT 02 RW 13</h1>
+<p class="sub">Tahun 2026 · Diperbarui 10 Desember 2026 · <span id="vc"></span></p>
+<div class="tabs"><button class="on" data-t="k">Ringkasan Kas</button><button data-t="r">Rekap Iuran Warga</button></div>
+<div class="chips" id="ch"></div>
+<section id="k"><div class="cards" id="cd"></div>
+<div class="box"><h2 id="tt"></h2><div class="w"><table id="tb"></table></div></div>
+<p class="sub">Pengurus: Ketua RT Achmad Muallim Alfaizin · Bendahara Ade Miftah. Pembayaran non-tunai: DANA 081807348263 atau BCA 1080879756 a.n. Ade Miftah.</p>
+<div class="box"><h2>Pemasukan <span class="in">■</span> &amp; pengeluaran <span class="out">■</span> per bulan</h2><div class="bars" id="bs"></div></div></section>
+<section id="r" hidden><input id="q" placeholder="Cari nama atau blok/nomor rumah…">
+<div class="box"><h2>Rekap iuran kas warga 2026 (✓ = sudah bayar)</h2><div class="w"><table id="rt"></table></div></div>
+<div class="box"><h2 id="ah"></h2><div class="w"><table id="at"></table></div></div></section>
+</main>
 <script>
-const DATA = {"months":[{"name":"Januari","blocks":{"kas":{"open":1722000,"tx":[{"d":"2025-12-05","k":"Pembayaran kebersihan sampah bulan Desember 2025","in":0,"out":1140000},{"d":"2025-12-06","k":"Penerimaan iuran warga bulan Desember 2025 (63 bulan dari 46 KK)","in":3780000,"out":0},{"d":"2025-12-08","k":"Pembayaran gaji keamanan","in":0,"out":1400000},{"d":"2025-12-08","k":"Pembelian snack penagihan iuran","in":0,"out":100000},{"d":"2025-12-08","k":"Pembelian kopi keamanan","in":0,"out":50000}]}},"open":1722000,"in":3780000,"out":2690000,"close":2812000},{"name":"Februari","blocks":{"kas":{"open":2812000,"tx":[{"d":"2026-02-06","k":"Pembayaran kebersihan sampah bulan Januari 2026","in":0,"out":1140000},{"d":"2026-02-09","k":"Penerimaan iuran warga bulan Januari 2026 (50 bulan dari 44 KK)","in":3000000,"out":0},{"d":"2026-02-09","k":"Pembayaran gaji keamanan","in":0,"out":1500000},{"d":"2026-02-09","k":"Pembelian snack penagihan iuran","in":0,"out":100000},{"d":"2026-02-09","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-02-13","k":"Pembelian terpal tebal A20 ukuran 3x3 m (2 lembar)","in":0,"out":257100},{"d":"2026-02-16","k":"Santunan untuk warga yang sakit – Ibu Dayat (B4 No. 11)","in":0,"out":200000},{"d":"2026-02-16","k":"Santunan untuk warga yang sakit – Ibu Erwan (B1 No. 4)","in":0,"out":200000},{"d":"2026-02-16","k":"Santunan untuk warga yang sakit – Ananda Hasya putri Bp. Hendri (B2 No. 15)","in":0,"out":200000},{"d":"2026-02-17","k":"Biaya penebangan pohon di fasum utama","in":0,"out":500000},{"d":"2026-02-26","k":"Iuran Posyandu 2 bulan (Jan dan Feb 2026)","in":0,"out":40000}]}},"open":2812000,"in":3000000,"out":4187100,"close":1624900},{"name":"Maret","blocks":{"kas":{"open":1624900,"tx":[{"d":"2026-03-02","k":"Santunan untuk warga yang sakit – Bapak Ade Wahyudi (B3 No. 1)","in":0,"out":200000},{"d":"2026-03-02","k":"Santunan untuk warga yang sakit – Ananda Vio","in":0,"out":200000},{"d":"2026-03-06","k":"Pembayaran kebersihan sampah bulan Februari 2026","in":0,"out":1140000},{"d":"2026-03-07","k":"Konsumsi rapat pembentukan panitia halal bihalal tahun 2026","in":0,"out":80000},{"d":"2026-03-09","k":"Penerimaan iuran warga bulan Februari 2026 (61 bulan dari 47 KK)","in":3660000,"out":0},{"d":"2026-03-09","k":"Pembayaran gaji keamanan","in":0,"out":1500000},{"d":"2026-03-09","k":"Pembelian snack penagihan iuran","in":0,"out":100000},{"d":"2026-03-09","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-03-13","k":"Pembelian lampu penerangan jalan Philips 30W sebanyak 3 buah","in":0,"out":169500},{"d":"2026-03-30","k":"Iuran Dana Sosial Kematian DKM bulan Jan - Mar 2026 – 58 KK x 3 bulan x Rp. 2.000","in":0,"out":348000}]}},"open":1624900,"in":3660000,"out":3787500,"close":1497400},{"name":"April","blocks":{"kas":{"open":1497400,"tx":[{"d":"2026-04-04","k":"Pembelian terpal ukuran 4x6 m","in":0,"out":260000},{"d":"2026-04-04","k":"Subsidi konsumsi kegiatan Halal Bihalal","in":0,"out":300000},{"d":"2026-04-04","k":"Pembelian kopi Kapal Api 1 bks besar","in":0,"out":35000},{"d":"2026-04-04","k":"Sumbangan Anggota DPRD Kota Serang Bapak Juhri, S.Pd","in":300000,"out":0},{"d":"2026-04-06","k":"Sisa dana kegiatan Halal Bihalal","in":44500,"out":0},{"d":"2026-04-08","k":"Penerimaan iuran warga bulan Maret 2026 (45 bulan dari 36 KK)","in":2700000,"out":0},{"d":"2026-04-08","k":"Pembayaran kebersihan sampah bulan Maret 2026","in":0,"out":1140000},{"d":"2026-04-08","k":"Pembayaran gaji keamanan","in":0,"out":1500000},{"d":"2026-04-08","k":"Pembelian snack penagihan iuran","in":0,"out":100000},{"d":"2026-04-08","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-04-18","k":"Biaya penebangan pohon di fasum utama","in":0,"out":500000}]}},"open":1497400,"in":3044500,"out":3885000,"close":656900},{"name":"Mei","blocks":{"kas":{"open":656900,"tx":[{"d":"2026-05-08","k":"Penerimaan iuran warga bulan April 2026 (56 bulan dari 44 KK)","in":3360000,"out":0},{"d":"2026-05-08","k":"Pembayaran kebersihan sampah bulan April 2026","in":0,"out":1140000},{"d":"2026-05-08","k":"Pembayaran gaji keamanan","in":0,"out":1500000},{"d":"2026-05-08","k":"Pembelian snack penagihan iuran","in":0,"out":100000},{"d":"2026-05-08","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-05-30","k":"Iuran Posyandu 3 bulan (Maret - Mei 2026)","in":0,"out":60000}]}},"open":656900,"in":3360000,"out":2850000,"close":1166900},{"name":"Juni","blocks":{"kas":{"open":1166900,"tx":[{"d":"2026-06-07","k":"Penerimaan iuran warga bulan Mei 2026 (58 bulan dari 45 KK)","in":3480000,"out":0},{"d":"2026-06-07","k":"Pembayaran gaji keamanan","in":0,"out":1500000},{"d":"2026-06-07","k":"Pembelian snack penagih iuran","in":0,"out":100000},{"d":"2026-06-07","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-06-08","k":"Pembayaran kebersihan sampah bulan Mei 2026","in":0,"out":1140000},{"d":"2026-06-08","k":"Iuran Dana Sosial Kematian DKM bulan April - Juni 2026 – 55 KK x 3 bulan x Rp. 2.000","in":0,"out":330000},{"d":"2026-06-09","k":"Pembelian Konsumsi rapat pemilihan RT","in":0,"out":30000},{"d":"2026-06-13","k":"Pembelian air muninum pembentukan pengurus RT baru","in":0,"out":20000},{"d":"2026-06-15","k":"Pembelian peralatan Pawai obor 1 Muharam (minyak tanah & bambu)","in":0,"out":140000},{"d":"2026-06-15","k":"Pembelian air minum peserta pawai obor","in":0,"out":20000},{"d":"2026-06-15","k":"Pembelian konsumsi peserta pawai obor (eskrim)","in":0,"out":288000},{"d":"2026-06-17","k":"Santunan warga sakit (Ananda Aira, B1/11C)","in":0,"out":200000},{"d":"2026-06-27","k":"Pembelian air minum gotongroyong warga","in":0,"out":40000},{"d":"2026-06-27","k":"Pembelian bensin mesin babat rumput","in":0,"out":20000},{"d":"2026-06-27","k":"Pembayaran mobil angkut sampah ranting dan daun Fasum","in":0,"out":300000},{"d":"2026-06-28","k":"Takziah ke pak Yuli di Pandeglang (B1/12A)","in":0,"out":250000}]}},"open":1166900,"in":3480000,"out":4428000,"close":218900},{"name":"Juli","blocks":{"kas":{"open":218900,"tx":[{"d":"2026-07-06","k":"Penerimaan iuran warga bulan July 2026 (56 bulan dari 57 KK)","in":3360000,"out":0},{"d":"2026-07-06","k":"Pembayaran gaji keamanan (Bulan July)","in":0,"out":1500000},{"d":"2026-07-06","k":"Pembelian snack penagih iuran","in":0,"out":100000},{"d":"2026-07-06","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-07-08","k":"Pembayaran kebersihan sampah bulan July 2026","in":0,"out":1140000},{"d":"2026-07-15","k":"Kasbon Kemanan (Pak Kadeli)","in":0,"out":500000},{"d":"2026-07-16","k":"Santunan Warga sakit (Ananda kinan B3/No.9)","in":0,"out":200000},{"d":"2026-07-23","k":"Santunan Warga sakit (Bu Erni B3/No.4) (Note: Kekurangan pinjam kas Ibu-ibu)","in":0,"out":200000}]}},"open":218900,"in":3360000,"out":3690000,"close":-111100},{"name":"Agustus","blocks":{"kas":{"open":0,"tx":[{"d":"2026-08-06","k":"Penerimaan iuran warga bulan July 2026 (61 bulan dari 57 KK@Rp.60.000)","in":3660000,"out":0},{"d":"2026-08-06","k":"Pembayaran iuran Dana Sosial July 2026 (52 bulan dari 57 KK@Rp.5.000)","in":260000,"out":0},{"d":"2026-08-06","k":"Pemasukan uang kencleng bulan July","in":160500,"out":0},{"d":"2026-08-06","k":"Sisa pembayaran gaji keamanan (Bulan July)","in":0,"out":1000000},{"d":"2026-08-06","k":"Pembelian snack penagih iuran","in":0,"out":100000},{"d":"2026-08-06","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-08-06","k":"Pembayaran kebersihan sampah bulan July 2026","in":0,"out":1140000},{"d":"2026-08-06","k":"Pembayaran pinjam kas Ibu-ibu","in":0,"out":111100},{"d":"2026-08-07","k":"Iuran Dansoskem DKM July-Sept (3 Bulan) = 57 KK x Rp.2.000","in":0,"out":342000}]}},"open":0,"in":4080500,"out":2743100,"close":1337400,"note":"Saldo akhir Juli minus Rp111.100 (kekurangan, ditalangi pinjam kas Ibu-ibu) sudah dikembalikan pada 6 Agustus, jadi saldo awal Agustus dihitung Rp0."},{"name":"September","blocks":{"kas":{"open":916900,"tx":[{"d":"2026-08-08","k":"Pembayaran Kas RW 2 bulan (Agustus & Sept @25.000)","in":0,"out":50000},{"d":"2026-08-11","k":"Pembelian Lampu Philip 2 pcs 19 Watt (Untuk di pos warga)","in":0,"out":73820},{"d":"2026-08-15","k":"Kasbon Keamanan bulan Agustus","in":0,"out":500000},{"d":"2026-08-23","k":"Iuran kosumsi kerjabakti di makam","in":0,"out":100000},{"d":"2026-08-31","k":"Sisa dana kegiatan Agustus 2026","in":14300,"out":0},{"d":"2026-09-02","k":"Pembelian Fitting lampu jalan & taman","in":0,"out":24000},{"d":"2026-09-07","k":"Penerimaan iuran warga bulan Agustus 2026 (47 bulan dari 57 KK@Rp.60.000)","in":2820000,"out":0},{"d":"2026-09-07","k":"Penerimaan iuran warga bulan Rumah Kosong Agustus 2026 (8 bulan @Rp.30.000)","in":240000,"out":0},{"d":"2026-09-07","k":"Sisa pembayaran gaji keamanan (Bulan Agustus)","in":0,"out":1000000},{"d":"2026-09-07","k":"Pembelian snack penagih iuran","in":0,"out":100000},{"d":"2026-09-07","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-09-08","k":"Pembayaran kebersihan sampah bulan Agustus 2026","in":0,"out":1140000},{"d":"2026-09-11","k":"Penerimaan iuran warga bulan Agustus 2026 (3 bulan dari 57 KK@Rp.60.000)","in":180000,"out":0},{"d":"2026-09-15","k":"Kasbon Keamanan bulan Agustus","in":0,"out":500000}]},"ds":{"open":260000,"tx":[{"d":"2026-09-04","k":"Santunan warga Sakit (Ananda Ahsan Blok B3, No.3)","in":0,"out":200000},{"d":"2026-09-07","k":"Pembayaran iuran Dana Sosial Agustus 2026 (46 bulan dari 57 KK@Rp.5.000)","in":230000,"out":0},{"d":"2026-09-08","k":"Santunan warga Sakit (Istri pak Yus Blok B4, No.12B)","in":0,"out":200000},{"d":"2026-09-09","k":"Pembayaran iuran Dana Sosial Agustus 2026 (3 bulan dari 57 KK@Rp.5.000)","in":15000,"out":0}]},"kencleng":{"open":160500,"tx":[{"d":"2026-09-07","k":"Pemasukan uang kencleng bulan Agustus","in":56000,"out":0}]}},"open":1337400,"in":3555300,"out":3937820,"close":954880},{"name":"Oktober","blocks":{"kas":{"open":633380,"tx":[{"d":"2026-10-07","k":"Penerimaan iuran warga bulan September 2026 (53 bulan dari 57 KK@Rp.60.000)","in":3180000,"out":0},{"d":"2026-10-07","k":"Sisa pembayaran gaji keamanan (Bulan September)","in":0,"out":1000000},{"d":"2026-10-07","k":"Pembelian snack penagih iuran","in":0,"out":100000},{"d":"2026-10-07","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-10-07","k":"Pembayaran kebersihan sampah bulan September 2026","in":0,"out":1140000},{"d":"2026-10-14","k":"Kasbon Keamanan bulan Oktober","in":0,"out":500000},{"d":"2026-10-17","k":"Pembelian konsumsi rapat RT (pembahasan kegiatan RT)","in":0,"out":30000},{"d":"2026-10-17","k":"Pembayaran KAS RW (2 Bulan - Okt & Nov)","in":0,"out":50000},{"d":"2026-10-30","k":"Iuran Dansoskem DKM Okt - Des (3 Bulan) = 57 KK x Rp.2.000","in":0,"out":342000}]},"ds":{"open":105000,"tx":[{"d":"2026-10-07","k":"Pembayaran iuran Dana Sosial September 2026 (53 bulan dari 57 KK@Rp.5.000)","in":265000,"out":0}]},"kencleng":{"open":216500,"tx":[{"d":"2026-10-07","k":"Pemasukan uang kencleng bulan September","in":49000,"out":0}]}},"open":954880,"in":3494000,"out":3212000,"close":1236880},{"name":"November","blocks":{"kas":{"open":601380,"tx":[{"d":"2026-11-07","k":"Penerimaan iuran warga bulan Oktober 2026 (48 bulan dari 57 KK@Rp.60.000)","in":2880000,"out":0},{"d":"2026-11-07","k":"Sisa pembayaran gaji keamanan (Bulan Oktober)","in":0,"out":1000000},{"d":"2026-11-07","k":"Pembelian snack penagih iuran","in":0,"out":100000},{"d":"2026-11-07","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-11-07","k":"Pembayaran kebersihan sampah bulan Oktober 2026","in":0,"out":1140000},{"d":"2026-11-15","k":"Pembelian aqua gelas kerja bakti (B2)","in":0,"out":20000},{"d":"2026-11-15","k":"Pembayaran angkut sampah kerja bakti (B2)","in":0,"out":250000},{"d":"2026-11-18","k":"Kasbon Keamanan bulan November","in":0,"out":500000}]},"ds":{"open":370000,"tx":[{"d":"2026-11-07","k":"Pembayaran iuran Dana Sosial Oktober 2026 (48 bulan dari 57 KK@Rp.5.000)","in":240000,"out":0},{"d":"2026-11-15","k":"Santunan warga Sakit (pak Fahmi Blok B1, No.25)","in":0,"out":200000},{"d":"2026-11-21","k":"Santunan warga Sakit (pak Purwa Blok B3, No.8)","in":0,"out":200000}]},"kencleng":{"open":265500,"tx":[{"d":"2026-11-07","k":"Pemasukan uang kencleng bulan Oktober","in":25000,"out":0}]}},"open":1236880,"in":3145000,"out":3460000,"close":921880},{"name":"Desember","blocks":{"kas":{"open":421380,"tx":[{"d":"2026-12-08","k":"Penerimaan iuran warga bulan November 2026 (49 bulan dari 57 KK@Rp.60.000)","in":2940000,"out":0},{"d":"2026-12-08","k":"Sisa pembayaran gaji keamanan (Bulan November)","in":0,"out":1000000},{"d":"2026-12-08","k":"Pembelian snack penagih iuran","in":0,"out":100000},{"d":"2026-12-08","k":"Pembelian kopi keamanan","in":0,"out":50000},{"d":"2026-12-08","k":"Pembayaran kebersihan sampah bulan November 2026","in":0,"out":1140000}]},"ds":{"open":210000,"tx":[{"d":"2026-12-08","k":"Pembayaran iuran Dana Sosial November 2026 (49 bulan dari 57 KK@Rp.5.000)","in":245000,"out":0}]},"kencleng":{"open":290500,"tx":[{"d":"2026-12-08","k":"Pemasukan uang kencleng bulan November","in":20000,"out":0}]}},"open":921880,"in":3205000,"out":2290000,"close":1836880}],"tunggakan":[{"no":1,"nama":"Adi","rumah":"A2/12A","unpaid":[10],"kosong":0},{"no":6,"nama":"Reka","rumah":"B1/5","unpaid":[10],"kosong":0},{"no":9,"nama":"Fitri","rumah":"B1/9","unpaid":[10],"kosong":0},{"no":18,"nama":"Agus R","rumah":"B1/17","unpaid":[7,8,9,10],"kosong":0},{"no":19,"nama":"Pura","rumah":"B1/18","unpaid":[9,10],"kosong":0},{"no":21,"nama":"Adi","rumah":"B1/20","unpaid":[7,8,9,10],"kosong":0},{"no":23,"nama":"Suyanto","rumah":"B1/22","unpaid":[10],"kosong":0},{"no":28,"nama":"Fadli","rumah":"B2/1","unpaid":[9,10],"kosong":0},{"no":29,"nama":"Iip","rumah":"B2/3","unpaid":[8,9,10],"kosong":0},{"no":34,"nama":"Ghea Hadi","rumah":"B2/12A","unpaid":[9,10],"kosong":4},{"no":35,"nama":"Suherdi","rumah":"B2/12B","unpaid":[8,9,10],"kosong":0},{"no":37,"nama":"Hendri","rumah":"B2/15","unpaid":[9,10],"kosong":0},{"no":38,"nama":"Ade W","rumah":"B3/1","unpaid":[10],"kosong":0},{"no":45,"nama":"Purwa","rumah":"B3/8","unpaid":[10],"kosong":0},{"no":47,"nama":"Roni","rumah":"B3/10","unpaid":[9,10],"kosong":6},{"no":49,"nama":"Nasser","rumah":"B3/12A","unpaid":[10],"kosong":0},{"no":55,"nama":"Asril","rumah":"B4/5","unpaid":[7,8,9,10],"kosong":0},{"no":63,"nama":"Aen","rumah":"B4/14","unpaid":[10],"kosong":0}]};
-const TARIF = 65000;
-const BLN = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
-const M = DATA.months;
-const rp = n => (n<0?'-':'') + 'Rp' + Math.abs(n).toLocaleString('id-ID');
-const POS = {kas:'Kas', ds:'Dana Sosial', kencleng:'Kencleng'};
-const fmtDate = s => { if(!s) return ''; const [y,m,d]=s.split('-'); return (+d)+' '+BLN[+m-1]+(y!=='2026'?' '+y:''); };
-const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const $ = id => document.getElementById(id);
-
-// tanggal data terakhir
-let lastDate='';
-M.forEach(m=>Object.values(m.blocks).forEach(b=>b.tx.forEach(t=>{ if(t.d && t.d>lastDate) lastDate=t.d; })));
-const LONG = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
-if(lastDate){ const [y,m,d]=lastDate.split('-'); $('upd').textContent='Data s.d. '+(+d)+' '+LONG[+m-1]+' '+y; }
-
-// tabs
-let cur = M.length-1;
-const tabs = $('tabs');
-M.forEach((m,i)=>{
-  const b=document.createElement('button');
-  b.type='button'; b.role='tab'; b.textContent=m.name; b.id='tab'+i;
-  b.addEventListener('click',()=>select(i));
-  b.addEventListener('keydown',e=>{
-    if(e.key==='ArrowRight') select(Math.min(M.length-1,cur+1),true);
-    if(e.key==='ArrowLeft') select(Math.max(0,cur-1),true);
-  });
-  tabs.appendChild(b);
-});
-
-function select(i,focus){
-  cur=i;
-  [...tabs.children].forEach((b,j)=>{ b.setAttribute('aria-selected',j===i); b.tabIndex=j===i?0:-1; });
-  const el=tabs.children[i];
-  if(focus) el.focus();
-  el.scrollIntoView({inline:'center',block:'nearest'});
-  renderMonth(); drawCharts();
-}
-
-function renderMonth(){
-  const m=M[cur];
-  $('hero').innerHTML =
-    '<div class="lbl">Saldo akhir '+esc(m.name)+' 2026</div>'+
-    '<div class="big num">'+rp(m.close)+'</div>'+
-    '<div class="ledger num">'+
-      '<div><span>Saldo awal</span><b>'+rp(m.open)+'</b></div>'+
-      '<div class="in"><span>Pemasukan</span><b>+ '+rp(m.in).replace('Rp','Rp')+'</b></div>'+
-      '<div class="out"><span>Pengeluaran</span><b>− '+rp(m.out)+'</b></div>'+
-    '</div>'+(m.note?'<p class="note">'+esc(m.note)+'</p>':'');
-
-  const keys=Object.keys(m.blocks);
-  let h='<h2>Rincian transaksi '+esc(m.name)+'</h2>';
-  if(keys.length>1){
-    h+='<div class="poslist">';
-    keys.forEach(k=>{
-      const b=m.blocks[k], i=b.tx.reduce((a,t)=>a+t.in,0), o=b.tx.reduce((a,t)=>a+t.out,0);
-      h+='<div class="posrow"><div><b>'+POS[k]+'</b><div class="small num">Awal '+rp(b.open)+' · Masuk '+rp(i)+' · Keluar '+rp(o)+'</div></div><div class="num"><b>'+rp(b.open+i-o)+'</b></div></div>';
-    });
-    h+='</div>';
-  }
-  keys.forEach(k=>{
-    const b=m.blocks[k], i=b.tx.reduce((a,t)=>a+t.in,0), o=b.tx.reduce((a,t)=>a+t.out,0);
-    if(keys.length>1) h+='<h3>'+POS[k]+'</h3>';
-    if(!b.tx.length){ h+='<p class="empty">Belum ada transaksi.</p>'; return; }
-    h+='<ul class="tx num">';
-    b.tx.forEach(t=>{
-      h+='<li><div><span class="small">'+fmtDate(t.d)+'</span><br>'+esc(t.k)+'</div><div class="amt '+(t.in?'in':'out')+'">'+(t.in?'+ '+rp(t.in):'− '+rp(t.out))+'</div></li>';
-    });
-    h+='<li class="tot"><div>Jumlah</div><div class="amt"><span class="in">+ '+rp(i)+'</span><br><span class="out">− '+rp(o)+'</span></div></li></ul>';
-  });
-  $('pos').innerHTML=h;
-}
-
-// tunggakan: s.d. bulan sebelum bulan terakhir laporan
-function renderTunggakan(){
-  const last=M.length-1, upto=last-1; // indeks bulan terakhir yang dihitung
-  const rows=DATA.tunggakan.map(r=>({...r,u:r.unpaid.filter(i=>i<=upto)})).filter(r=>r.u.length)
-    .sort((a,b)=>b.u.length-a.u.length||a.no-b.no);
-  const bulan=rows.reduce((a,r)=>a+r.u.length,0);
-  let h='<h2>Tunggakan iuran Jan–'+LONG[upto]+' 2026</h2>';
-  if(!rows.length){ h+='<p class="empty">Tidak ada tunggakan.</p>'; $('tunggakan').innerHTML=h; return; }
-  h+='<p class="sum num">'+rows.length+' warga, '+bulan+' bulan, total <b>'+rp(bulan*TARIF)+'</b> (Rp'+TARIF.toLocaleString('id-ID')+' per bulan: iuran + dana sosial). Rumah kosong tidak dihitung.</p>';
-  h+='<div class="scroll"><table class="num"><thead><tr><th>Nama</th><th>Blok/No</th><th>Bulan</th><th class="r">Jumlah</th></tr></thead><tbody>';
-  rows.forEach(r=>{
-    h+='<tr><td>'+esc(r.nama)+'</td><td>'+esc(r.rumah)+'</td><td><div class="chips">'+r.u.map(i=>'<span class="chip">'+BLN[i]+'</span>').join('')+'</div></td><td class="r">'+rp(r.u.length*TARIF)+'</td></tr>';
-  });
-  h+='</tbody></table></div>';
-  $('tunggakan').innerHTML=h;
-}
-
-// grafik
-function css(v){ return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
-function juta(n){ return (n/1e6).toLocaleString('id-ID',{maximumFractionDigits:1}); }
-function drawCharts(){
-  const W=640,H=250,L=40,R=10,T=10,B=28, iw=W-L-R, ih=H-T-B;
-  const cIn=css('--in'), cOut=css('--out'), cInk=css('--muted'), cLine=css('--line'), cAcc=css('--accent');
-  // chart 1: pemasukan vs pengeluaran
-  const max1=Math.ceil(Math.max(...M.map(m=>Math.max(m.in,m.out)))/1e6)*1e6;
-  const step=iw/M.length, bw=Math.min(16,step/2-3);
-  let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Pemasukan dan pengeluaran per bulan">';
-  for(let g=0;g<=4;g++){
-    const v=max1*g/4, y=T+ih-ih*g/4;
-    s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'" stroke="'+cLine+'"/><text x="'+(L-6)+'" y="'+(y+4)+'" text-anchor="end" font-size="11" fill="'+cInk+'">'+juta(v)+'</text>';
-  }
-  M.forEach((m,i)=>{
-    const x=L+step*i+step/2, hi=ih*m.in/max1, ho=ih*m.out/max1;
-    const sel=i===cur;
-    if(sel) s+='<rect x="'+(x-step/2+1)+'" y="'+T+'" width="'+(step-2)+'" height="'+ih+'" fill="'+cLine+'" opacity=".45" rx="4"/>';
-    s+='<rect x="'+(x-bw-1)+'" y="'+(T+ih-hi)+'" width="'+bw+'" height="'+hi+'" fill="'+cIn+'" rx="2"><title>'+m.name+' pemasukan '+rp(m.in)+'</title></rect>';
-    s+='<rect x="'+(x+1)+'" y="'+(T+ih-ho)+'" width="'+bw+'" height="'+ho+'" fill="'+cOut+'" rx="2"><title>'+m.name+' pengeluaran '+rp(m.out)+'</title></rect>';
-    s+='<text x="'+x+'" y="'+(H-9)+'" text-anchor="middle" font-size="11" fill="'+cInk+'" font-weight="'+(sel?700:400)+'">'+BLN[LONG.indexOf(m.name)]+'</text>';
-  });
-  s+='</svg>';
-  $('c1').innerHTML='<h3>Pemasukan dan pengeluaran per bulan (juta Rp)</h3><div class="legend"><span><i style="background:'+cIn+'"></i>Pemasukan</span><span><i style="background:'+cOut+'"></i>Pengeluaran</span></div>'+s;
-
-  // chart 2: saldo akhir
-  const vals=M.map(m=>m.close), mn=Math.min(0,...vals), mx=Math.ceil(Math.max(...vals)/5e5)*5e5, lo=Math.floor(mn/5e5)*5e5;
-  const y=v=>T+ih-ih*(v-lo)/(mx-lo);
-  let t='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Saldo akhir per bulan">';
-  for(let g=0;g<=4;g++){
-    const v=lo+(mx-lo)*g/4, yy=y(v);
-    t+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy+'" y2="'+yy+'" stroke="'+cLine+'"/><text x="'+(L-6)+'" y="'+(yy+4)+'" text-anchor="end" font-size="11" fill="'+cInk+'">'+juta(v)+'</text>';
-  }
-  const pts=M.map((m,i)=>[L+step*i+step/2,y(m.close)]);
-  t+='<polyline fill="none" stroke="'+cAcc+'" stroke-width="2.5" stroke-linejoin="round" points="'+pts.map(p=>p.join(',')).join(' ')+'"/>';
-  pts.forEach((p,i)=>{
-    const sel=i===cur;
-    t+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+(sel?6:3.5)+'" fill="'+(sel?cAcc:css('--panel'))+'" stroke="'+cAcc+'" stroke-width="2"><title>'+M[i].name+' '+rp(M[i].close)+'</title></circle>';
-    t+='<text x="'+p[0]+'" y="'+(H-9)+'" text-anchor="middle" font-size="11" fill="'+cInk+'" font-weight="'+(sel?700:400)+'">'+BLN[LONG.indexOf(M[i].name)]+'</text>';
-  });
-  t+='</svg>';
-  $('c2').innerHTML='<h3>Saldo akhir per bulan (juta Rp)</h3>'+t;
-}
-window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',drawCharts);
-
-renderTunggakan();
-select(M.length-1);
-
-// jumlah pengunjung (GoatCounter)
-fetch('https://ademiftah.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():Promise.reject())
-  .then(j=>{ if(j&&j.count) $('visit').textContent='Pengunjung: '+j.count; }).catch(()=>{});
-</script>
-</body>
-</html>
+const D={"open":1722000,"n":12,"t":[[0,45996,"Bayar kebersihan sampah Des 2025",-1140000,"k"],[0,45997,"Iuran warga Des 2025 (63 bln, 46 KK)",3780000,"k"],[0,45999,"Gaji keamanan",-1400000,"k"],[0,45999,"Snack penagihan iuran",-100000,"k"],[0,45999,"Kopi keamanan",-50000,"k"],[1,46059,"Bayar kebersihan sampah Jan 2026",-1140000,"k"],[1,46062,"Iuran warga Jan 2026 (50 bln, 44 KK)",3000000,"k"],[1,46062,"Gaji keamanan",-1500000,"k"],[1,46062,"Snack penagihan iuran",-100000,"k"],[1,46062,"Kopi keamanan",-50000,"k"],[1,46066,"Terpal tebal A20 3x3 m (2 lembar)",-257100,"k"],[1,46069,"Santunan warga sakit (B4/11)",-200000,"k"],[1,46069,"Santunan warga sakit (B1/4)",-200000,"k"],[1,46069,"Santunan warga sakit (B2/15)",-200000,"k"],[1,46070,"Penebangan pohon di fasum utama",-500000,"k"],[1,46079,"Iuran Posyandu 2 bln (Jan-Feb)",-40000,"k"],[2,46083,"Santunan warga sakit (B3/1)",-200000,"k"],[2,46083,"Santunan warga sakit",-200000,"k"],[2,46087,"Bayar kebersihan sampah Feb 2026",-1140000,"k"],[2,46088,"Konsumsi rapat panitia halal bihalal 2026",-80000,"k"],[2,46090,"Iuran warga Feb 2026 (61 bln, 47 KK)",3660000,"k"],[2,46090,"Gaji keamanan",-1500000,"k"],[2,46090,"Snack penagihan iuran",-100000,"k"],[2,46090,"Kopi keamanan",-50000,"k"],[2,46094,"Lampu penerangan jalan Philips 30W x3",-169500,"k"],[2,46111,"Dana Sosial Kematian DKM Jan-Mar (58 KK x 3 bln x Rp2.000)",-348000,"k"],[3,46116,"Terpal 4x6 m",-260000,"k"],[3,46116,"Subsidi konsumsi Halal Bihalal",-300000,"k"],[3,46116,"Kopi Kapal Api 1 bks besar",-35000,"k"],[3,46116,"Sumbangan Anggota DPRD Kota Serang",300000,"k"],[3,46118,"Sisa dana kegiatan Halal Bihalal",44500,"k"],[3,46120,"Iuran warga Mar 2026 (45 bln, 36 KK)",2700000,"k"],[3,46120,"Bayar kebersihan sampah Mar 2026",-1140000,"k"],[3,46120,"Gaji keamanan",-1500000,"k"],[3,46120,"Snack penagihan iuran",-100000,"k"],[3,46120,"Kopi keamanan",-50000,"k"],[3,46130,"Penebangan pohon di fasum utama",-500000,"k"],[4,46150,"Iuran warga Apr 2026 (56 bln, 44 KK)",3360000,"k"],[4,46150,"Bayar kebersihan sampah Apr 2026",-1140000,"k"],[4,46150,"Gaji keamanan",-1500000,"k"],[4,46150,"Snack penagihan iuran",-100000,"k"],[4,46150,"Kopi keamanan",-50000,"k"],[4,46172,"Iuran Posyandu 3 bln (Mar-Mei)",-60000,"k"],[5,46180,"Iuran warga Mei 2026 (58 bln, 45 KK)",3480000,"k"],[5,46180,"Gaji keamanan",-1500000,"k"],[5,46180,"Snack penagih iuran",-100000,"k"],[5,46180,"Kopi keamanan",-50000,"k"],[5,46181,"Bayar kebersihan sampah Mei 2026",-1140000,"k"],[5,46181,"Dana Sosial Kematian DKM Apr-Jun (55 KK x 3 bln x Rp2.000)",-330000,"k"],[5,46182,"Konsumsi rapat pemilihan RT",-30000,"k"],[5,46186,"Air minum pembentukan pengurus RT baru",-20000,"k"],[5,46188,"Peralatan pawai obor 1 Muharam (minyak tanah & bambu)",-140000,"k"],[5,46188,"Air minum peserta pawai obor",-20000,"k"],[5,46188,"Konsumsi peserta pawai obor (es krim)",-288000,"k"],[5,46190,"Santunan warga sakit (B1/11C)",-200000,"k"],[5,46200,"Air minum gotong royong warga",-40000,"k"],[5,46200,"Bensin mesin babat rumput",-20000,"k"],[5,46200,"Mobil angkut sampah ranting & daun fasum",-300000,"k"],[5,46201,"Takziah ke Pandeglang (B1/12A)",-250000,"k"],[6,46209,"Iuran warga Jul 2026 (56 bln, 57 KK)",3360000,"k"],[6,46209,"Gaji keamanan (Jul)",-1500000,"k"],[6,46209,"Snack penagih iuran",-100000,"k"],[6,46209,"Kopi keamanan",-50000,"k"],[6,46211,"Bayar kebersihan sampah Jul 2026",-1140000,"k"],[6,46218,"Kasbon keamanan (Pak Kadeli)",-500000,"k"],[6,46219,"Santunan warga sakit (B3/9)",-200000,"k"],[6,46226,"Santunan warga sakit (B3/4)",-200000,"k"],[6,46226,"Pinjaman kas Ibu-ibu (menutup kekurangan kas)",111100,"k"],[7,46240,"Iuran warga Jul 2026 (61 bln, 57 KK @Rp60.000)",3660000,"k"],[7,46240,"Iuran Dana Sosial Jul (52 bln @Rp5.000)",260000,"d"],[7,46240,"Uang kencleng Jul",160500,"c"],[7,46240,"Sisa gaji keamanan (Jul)",-1000000,"k"],[7,46240,"Snack penagih iuran",-100000,"k"],[7,46240,"Kopi keamanan",-50000,"k"],[7,46240,"Bayar kebersihan sampah Jul 2026",-1140000,"k"],[7,46240,"Bayar pinjam kas Ibu-ibu",-111100,"k"],[7,46241,"Dana Sosial Kematian DKM Jul-Sep (57 KK x 3 bln x Rp2.000)",-342000,"k"],[8,46242,"Kas RW 2 bln (Agu & Sep @Rp25.000)",-50000,"k"],[8,46245,"Lampu Philips 19W x2 (pos warga)",-73820,"k"],[8,46249,"Kasbon keamanan Agustus",-500000,"k"],[8,46257,"Iuran konsumsi kerja bakti di makam",-100000,"k"],[8,46265,"Sisa dana kegiatan Agustus 2026",14300,"k"],[8,46267,"Fitting lampu jalan & taman",-24000,"k"],[8,46269,"Santunan warga sakit (B3/3)",-200000,"d"],[8,46272,"Iuran warga Agu 2026 (47 bln, 57 KK @Rp60.000)",2820000,"k"],[8,46272,"Iuran rumah kosong Agu (8 bln @Rp30.000)",240000,"k"],[8,46272,"Iuran Dana Sosial Agu (46 bln @Rp5.000)",230000,"d"],[8,46272,"Uang kencleng Agu",56000,"c"],[8,46272,"Sisa gaji keamanan (Agu)",-1000000,"k"],[8,46272,"Snack penagih iuran",-100000,"k"],[8,46272,"Kopi keamanan",-50000,"k"],[8,46273,"Bayar kebersihan sampah Agu 2026",-1140000,"k"],[8,46273,"Santunan warga sakit (B4/12B)",-200000,"d"],[8,46274,"Iuran Dana Sosial Agu (3 bln @Rp5.000)",15000,"d"],[8,46276,"Iuran warga Agu 2026 (3 bln, 57 KK @Rp60.000)",180000,"k"],[8,46280,"Kasbon keamanan Agustus",-500000,"k"],[9,46302,"Iuran warga Sep 2026 (53 bln dari 57 KK @Rp60.000)",3180000,"k"],[9,46302,"Iuran Dana Sosial Sep (53 bln @Rp5.000)",265000,"d"],[9,46302,"Uang kencleng Sep",49000,"c"],[9,46302,"Sisa gaji keamanan (Sep)",-1000000,"k"],[9,46302,"Snack penagih iuran",-100000,"k"],[9,46302,"Kopi keamanan",-50000,"k"],[9,46302,"Bayar kebersihan sampah Sep 2026",-1140000,"k"],[9,46309,"Kasbon keamanan Oktober",-500000,"k"],[9,46312,"Konsumsi rapat RT (pembahasan kegiatan RT)",-30000,"k"],[9,46312,"Kas RW 2 bln (Okt & Nov @Rp25.000)",-50000,"k"],[9,46325,"Dana Sosial Kematian DKM Okt-Des (57 KK x 3 bln x Rp2.000)",-342000,"k"],[10,46333,"Iuran warga Okt 2026 (48 bln dari 57 KK @Rp60.000)",2880000,"k"],[10,46333,"Iuran Dana Sosial Okt (48 bln @Rp5.000)",240000,"d"],[10,46333,"Uang kencleng Okt",25000,"c"],[10,46333,"Sisa gaji keamanan (Okt)",-1000000,"k"],[10,46333,"Snack penagih iuran",-100000,"k"],[10,46333,"Kopi keamanan",-50000,"k"],[10,46333,"Bayar kebersihan sampah Okt 2026",-1140000,"k"],[10,46341,"Aqua gelas kerja bakti (B2)",-20000,"k"],[10,46341,"Bayar angkut sampah kerja bakti (B2)",-250000,"k"],[10,46341,"Santunan warga sakit (B1/25)",-200000,"d"],[10,46344,"Kasbon keamanan November",-500000,"k"],[10,46347,"Santunan warga sakit (B3/8)",-200000,"d"],[11,46364,"Iuran warga Nov 2026 (49 bln dari 57 KK @Rp60.000)",2940000,"k"],[11,46364,"Iuran Dana Sosial Nov (49 bln @Rp5.000)",245000,"d"],[11,46364,"Uang kencleng Nov",20000,"c"],[11,46364,"Sisa gaji keamanan (Nov)",-1000000,"k"],[11,46364,"Snack penagih iuran",-100000,"k"],[11,46364,"Kopi keamanan",-50000,"k"],[11,46364,"Bayar kebersihan sampah Nov 2026",-1140000,"k"]],"r":[["Adi","A2/12A","111111111100","","000000000000"],["Ahmad","B1/1","000000000000","","111111111111"],["Nanang","B1/2","111111111110","","000000000000"],["Iwan","B1/3","111111111110","","000000000000"],["Irwan","B1/4","111111111110","","000000000000"],["Reka","B1/5","111111111100","","000000000000"],["Ganda","B1/7","111111111110","","000000000000"],["Mia","B1/8","111111111110","","000000000000"],["Fitri","B1/9","111111111100","","000000000000"],["Ali","B1/10","011110000010","","100001111100"],["Heksa","B1/11A","111111111110","","000000000000"],["Sri Sekar","B1/11B","000000000000","","111111111111"],["Rohadi","B1/11C","111111111110","","000000000000"],["Yuli","B1/12A","111111111110","","000000000000"],["Budi","B1/12B","111111111111","","000000000000"],["Nirwan","B1/14","111111111110","","000000000000"],["Padil","B1/16","111111111110","","000000000000"],["Agus R","B1/17","111111100000","","000000000000"],["Pura","B1/18","111111111000","","000000000000"],["Erwan","B1/19","111111111110","","000000000000"],["Adi","B1/20","111111100000","","000000000000"],["Mala","B1/21","100000111110","baru bulan july 26","011111000000"],["Suyanto","B1/22","111111111100","","000000000000"],["Amri","B1/23","111111111110","","000000000000"],["Rifa’i","B1/24","111111111110","","000000000000"],["Tb. Fahmi","B1/25","111111111110","","000000000000"],["Suhar","B1/27","111111111110","","000000000000"],["Fadli","B2/1","111111111000","","000000000000"],["Iip","B2/3","111111110000","","000000000000"],["Mukhlis","B2/6","111111111110","","000000000000"],["Yunivia","B2/7","111111111110","","000000000000"],["Ade M","B2/8","111111111110","","000000000000"],["Agus","B2/9","111111111110","","000000000000"],["Ghea Hadi","B2/12A","000011111000","","111100000000"],["Suherdi","B2/12B","111111110000","","000000000000"],["Dedi M","B2/14","111111111110","","000000000000"],["Hendri","B2/15","111111111000","","000000000000"],["Ade W","B3/1","111111111100","","000000000000"],["Irwan C","B3/2","111111111110","","000000000000"],["Irfan H","B3/3","111111111110","","000000000000"],["Jaelani","B3/4","111111111110","","000000000000"],["Yeri","B3/5","111111111110","","000000000000"],["Tina","B3/6","111111111110","","000000000000"],["Abdah","B3/7","000110000000","","111001111111"],["Purwa","B3/8","111111111100","","000000000000"],["H. Dede","B3/9","111111111110","","000000000000"],["Roni","B3/10","000000111000","","111111000000"],["Arif","B3/11","111111111111","","000000000000"],["Nasser","B3/12A","111111111100","","000000000000"],["Angga","B3/12B","000000000000","","111111111111"],["Romi","B3/14","111111111111","","000000000000"],["Fathir","B3/15","111111111110","","000000000000"],["Muallim","B4/2","111111111111","","000000000000"],["Abdi","B4/3","111111111110","","000000000000"],["Asril","B4/5","111111100000","","000000000000"],["Taufik","B4/7","000000011111","","111111100000"],["Frans","B4/8","111111111111","","000000000000"],["Kusnadi","B4/9","111111111110","","000000000000"],["Eka","B4/10","111111111110","","000000000000"],["Dayat","B4/11","111111111110","","000000000000"],["Diky","B4/12A","111111111111","","000000000000"],["Yus H","B4/12B","111111111110","","000000000000"],["Aen","B4/14","111111111100","","000000000000"]]};
+const MO=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const NM=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+const PL={k:'',d:'Dana Sosial',c:'Kencleng'};
+const rp=n=>(n<0?'−':'')+'Rp '+Math.abs(n).toLocaleString('id-ID');
+const dt=s=>{const d=new Date(Date.UTC(1899,11,30)+s*864e5);return d.getUTCDate()+' '+MO[d.getUTCMonth()]+' '+d.getUTCFullYear()};
+const $=i=>document.getElementById(i);
+const sel=new Set([D.n-1]);
+const act=()=>(sel.size?[...sel]:[...Array(D.n).keys()]).sort((x,y)=>x-y);
+function chips(){$('ch').innerHTML='<button class="chip'+(sel.size?'':' on')+'" data-m="all">Semua bulan</button>'+MO.slice(0,D.n).map((m,i)=>'<button class="chip'+(sel.has(i)?' on':'')+'" data-m="'+i+'">'+m+'</button>').join('')}
+function drawK(){
+const a=act(),s=new Set(a),mx=a[a.length-1],rows=D.t.filter(x=>s.has(x[0]));
+const inc=rows.reduce((t,x)=>t+(x[3]>0?x[3]:0),0),out=rows.reduce((t,x)=>t-(x[3]<0?x[3]:0),0);
+const pot={k:D.open,d:0,c:0};D.t.forEach(x=>{if(x[0]<=mx)pot[x[4]]+=x[3]});
+const bal=pot.k+pot.d+pot.c,net=inc-out;
+const lb=sel.size?a.map(i=>NM[i]).join(', '):'Semua bulan (Jan–'+MO[D.n-1]+')';
+$('cd').innerHTML='<div class="c sm"><small>Total pemasukan</small><b class="in">'+rp(inc)+'</b></div><div class="c sm"><small>Total pengeluaran</small><b class="out">'+rp(out)+'</b></div><div class="c big"><small>Saldo kas s.d. akhir '+NM[mx]+'</small><b>'+rp(bal)+'</b><em>Kas '+rp(pot.k)+' · Dana Sosial '+rp(pot.d)+' · Kencleng '+rp(pot.c)+'</em></div>';
+const per=[...Array(D.n).keys()].map(i=>{let p=0,q=0;D.t.forEach(x=>{if(x[0]==i)x[3]>0?p+=x[3]:q-=x[3]});return[i,p,q]});
+const mv=Math.max(...per.flatMap(x=>[x[1],x[2]]),1);
+$('bs').innerHTML=per.map(([i,p,q])=>'<div class="b" style="opacity:'+(!sel.size||sel.has(i)?1:.35)+'"><div class="bb"><i title="'+rp(p)+'" style="height:'+p/mv*100+'%;background:var(--in)"></i><i title="'+rp(q)+'" style="height:'+q/mv*100+'%;background:var(--out)"></i></div>'+MO[i]+'</div>').join('');
+$('tt').textContent='Rincian transaksi: '+lb;
+$('tb').innerHTML='<thead><tr><th>Tanggal</th><th>Bulan</th><th>Uraian</th><th class="n">Pemasukan</th><th class="n">Pengeluaran</th></tr></thead><tbody>'+rows.map(x=>'<tr><td>'+dt(x[1])+'</td><td>'+MO[x[0]]+'</td><td class="d">'+x[2]+(PL[x[4]]?'<span class="tg">'+PL[x[4]]+'</span>':'')+'</td><td class="n in">'+(x[3]>0?rp(x[3]):'')+'</td><td class="n out">'+(x[3]<0?rp(-x[3]):'')+'</td></tr>').join('')+'</tbody><tfoot><tr><td colspan="3">Jumlah</td><td class="n in">'+rp(inc)+'</td><td class="n out">'+rp(out)+'</td></tr></tfoot>'}
+function drawR(){
+const cols=[...Array(12).keys()],q=$('q').value.toLowerCase();
+const rs=D.r.map((r,i)=>[i+1,...r]).filter(r=>(r[1]+r[2]).toLowerCase().includes(q));
+const cnt=r=>cols.reduce((t,c)=>t+ +r[3][c],0);
+$('rt').innerHTML='<thead><tr><th>No</th><th>Nama</th><th>Alamat</th>'+cols.map(c=>'<th class="m">'+MO[c]+'</th>').join('')+'<th class="n">Jumlah</th></tr></thead><tbody>'+rs.map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+(r[4]?'<span class="tg">'+r[4]+'</span>':'')+'</td><td>'+r[2]+'</td>'+cols.map(c=>'<td class="m"'+(r[3][c]!='1'&&r[5][c]=='1'?' style="background:rgba(192,57,43,.25)"':'')+'>'+(r[3][c]=='1'?'<span class="in">✓</span>':'<span style="color:var(--mu)">·</span>')+'</td>').join('')+'<td class="n">'+cnt(r)+'</td></tr>').join('')+'</tbody><tfoot><tr><td colspan="3">Jumlah KK membayar</td>'+cols.map(c=>'<td class="m">'+D.r.reduce((t,r)=>t+ +r[2][c],0)+'</td>').join('')+'<td class="n">'+D.r.reduce((t,r)=>t+cols.reduce((u,c)=>u+ +r[2][c],0),0)+'</td></tr></tfoot>';
+const uc=[...Array(D.n-1).keys()];
+const tg=D.r.map((r,i)=>{const st=/jul/i.test(r[3])?6:0;return[i+1,r[0],r[1],uc.filter(c=>c>=st&&r[2][c]!='1'&&r[4][c]!='1')]}).filter(x=>x[3].length&&(x[1]+x[2]).toLowerCase().includes(q));
+const tb=tg.reduce((t,x)=>t+x[3].length,0);
+$('ah').textContent='Warga menunggak iuran YTD (Jan–'+MO[D.n-2]+' 2026) · Rp65.000 per bulan (iuran Rp60.000 + dana sosial Rp5.000)';
+$('at').innerHTML='<thead><tr><th>No</th><th>Nama</th><th>Alamat</th><th>Bulan belum bayar</th><th class="n">Jml bulan</th><th class="n">Tunggakan</th></tr></thead><tbody>'+tg.map(x=>'<tr><td>'+x[0]+'</td><td>'+x[1]+'</td><td>'+x[2]+'</td><td class="d">'+x[3].map(c=>MO[c]).join(', ')+'</td><td class="n">'+x[3].length+'</td><td class="n out">'+rp(x[3].length*65000)+'</td></tr>').join('')+'</tbody><tfoot><tr><td colspan="4">Jumlah ('+tg.length+' KK)</td><td class="n">'+tb+'</td><td class="n out">'+rp(tb*65000)+'</td></tr></tfoot>'}
+function all(){chips();drawK();drawR()}
+$('ch').onclick=e=>{let m=e.target.dataset.m;if(m==null)return;if(m==='all')sel.clear();else{m=+m;const h=sel.has(m);sel.clear();if(!h)sel.add(m)}all()};
+$('q').oninput=drawR;
+document.querySelector('.tabs').onclick=e=>{const t=e.target.dataset.t;if(!t)return;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b===e.target));$('k').hidden=t!='k';$('ch').hidden=t!='k';$('r').hidden=t!='r'};
+all();
+fetch('https://ademiftah.goatcounter.com/counter/TOTAL.json').then(r=>r.json()).then(j=>{if(j&&j.count)$('vc').textContent='👁 '+j.count+' pengunjung'}).catch(()=>{});
+</script></body></html>
